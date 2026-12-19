@@ -63,9 +63,6 @@ int main(void) {
   <a href="https://github.com/futuremltz/Agenda-de-Contatos">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=futuremltz&repo=Agenda-de-Contatos&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&description_lines_count=2" />
   </a>
-  <a href="https://github.com/futuremltz/Projetos-em-Python">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=futuremltz&repo=Projetos-em-Python&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&description_lines_count=2" />
-  </a>
 </p>
 
 | Projeto | O que faz | Destaque |
@@ -73,9 +70,6 @@ int main(void) {
 | 💣 [**Campo Minado**](https://github.com/futuremltz/Campo-minado) | Jogo no terminal com tabuleiro 9x9 e bombas aleatórias | Revelação recursiva (flood fill) |
 | 🛰️ [**IMORTAL-1**](https://github.com/futuremltz/IMORTAL-1-Sistema-de-Bordo) | Sistema de bordo de um satélite: sensores, alertas e relatório | Máx/mín sem `if`, só com matemática |
 | 📒 [**Agenda de Contatos**](https://github.com/futuremltz/Agenda-de-Contatos) | CRUD completo no terminal | Favoritos com toggle |
-| 🗂️ [**Organizador de Arquivos**](https://github.com/futuremltz/Organizador-de-Arquivos) | Organiza uma pasta automaticamente por tipo de arquivo | Automação com `os` e `shutil` |
-| 🐍 [**Projetos em Python**](https://github.com/futuremltz/Projetos-em-Python) | Série de exercícios, cada um em seu repositório | Do IMC ao organizador de arquivos |
-| 🔧 [**Projetos em C++**](https://github.com/futuremltz/Projetos-em-cpp) | Série de exercícios em C++, cada um em seu repositório | Jogo de adivinhação vencido com busca binária |
 
 ---
 
